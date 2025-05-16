@@ -1,0 +1,1 @@
+It is an introduction to weather-app project.
